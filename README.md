@@ -13,7 +13,7 @@ Bu projede kullanılan ana teknoloji ve araçlar:
 
 | Kategori | Teknoloji / Araç | Kullanım Amacı |
 | :--- | :--- | :--- |
-| **Backend Framework** | Java 17 | Projenin ana programlama dili. |
+| **Backend Framework** | C# NetCore 9 | Projenin ana programlama dili. |
 | **Web Framework** | Spring Boot | Hızlı ve kolay API geliştirmek için ana framework (Dependency Injection, Otomatik Konfigürasyon). |
 | **Veri Tabanı** | H2 Database (In-Memory) | Geliştirme ve test aşamalarında kullanılan gömülü veri tabanı. *(NOT: JDBC/JPA kullanımı sayesinde kolayca PostgreSQL veya MySQL gibi kalıcı veri tabanlarına geçiş yapabilecek şekilde tasarlanmıştır.)* |
 | **API Test Aracı** | Postman / Swagger | API endpoint'lerinin test edilmesi ve belgelenmesi. |
@@ -43,7 +43,7 @@ Proje aşağıdaki temel işlevleri ve teknik yaklaşımları içermektedir:
 Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları takip edin:
 
 1.  **Gereksinimler:**
-    * Java 17 veya üzeri (JDK)
+    * C# .NetCore 9
     * Maven
     * Herhangi bir IDE (IntelliJ IDEA, VS Code vb.)
 
